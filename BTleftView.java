@@ -14,7 +14,6 @@ public class BTleftView {
         }
     }
 
-    // Approach 1: Level Order Traversal (BFS)
     static ArrayList<Integer> leftViewBFS(Node root) {
 
         ArrayList<Integer> ans = new ArrayList<>();
@@ -23,7 +22,7 @@ public class BTleftView {
             return ans;
         }
 
-        Queue<Node> q = new LinkedList<>();
+        java.util.Queue<Node> q = new LinkedList<>();
         q.add(root);
 
         while (!q.isEmpty()) {
@@ -51,8 +50,6 @@ public class BTleftView {
 
         return ans;
     }
-
-    // Approach 2: Recursion (DFS)
     static void leftViewRecursive(Node root, int level,
                                   ArrayList<Integer> ans) {
 
