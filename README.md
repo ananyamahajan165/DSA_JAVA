@@ -20,6 +20,9 @@ I use this repository to:
 - Prefix Sum
 - Math
 - Prime Numbers
+- Trees
+- Linked Lists
+- Stacks and Queues
 
 ## Problem Difficulty
 
