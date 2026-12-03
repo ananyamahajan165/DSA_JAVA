@@ -13,21 +13,20 @@ public class BTpathSum {
     }
 
     static boolean hasPathSum(Node root, int targetSum) {
+        return hasPathSum(root, (long) targetSum);
+    }
 
-        // Base case
+    private static boolean hasPathSum(Node root, long targetSum) {
         if (root == null) {
             return false;
         }
 
-        // Subtract current node value
         targetSum = targetSum - root.data;
 
-        // Check leaf node
         if (root.left == null && root.right == null) {
             return targetSum == 0;
         }
 
-        // Search left or right subtree
         return hasPathSum(root.left, targetSum) ||
                hasPathSum(root.right, targetSum);
     }
