@@ -33,8 +33,8 @@ public class BTPostorderTraversal {
             return;
         }
 
-        java.util.Stack<Node> stack1 = new java.util.Stack<>();
-        java.util.Stack<Node> stack2 = new java.util.Stack<>();
+        java.util.Deque<Node> stack1 = new java.util.ArrayDeque<>();
+        java.util.Deque<Node> stack2 = new java.util.ArrayDeque<>();
 
         stack1.push(root);
 
