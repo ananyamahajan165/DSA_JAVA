@@ -16,19 +16,19 @@ public class BTpathSum {
         return hasPathSum(root, (long) targetSum);
     }
 
-    private static boolean hasPathSum(Node root, long targetSum) {
+    private static boolean hasPathSum(Node root, long remainingSum) {
         if (root == null) {
             return false;
         }
 
-        targetSum = targetSum - root.data;
+        remainingSum -= root.data;
 
         if (root.left == null && root.right == null) {
-            return targetSum == 0;
+            return remainingSum == 0;
         }
 
-        return hasPathSum(root.left, targetSum) ||
-               hasPathSum(root.right, targetSum);
+        return hasPathSum(root.left, remainingSum) ||
+               hasPathSum(root.right, remainingSum);
     }
 
     public static void main(String[] args) {
