@@ -33,7 +33,7 @@ public class BTPreorderTraversal {
             return;
         }
 
-        java.util.Stack<Node> stack = new java.util.Stack<>();
+        java.util.Deque<Node> stack = new java.util.ArrayDeque<>();
 
         stack.push(root);
 
