@@ -1,8 +1,6 @@
 
 import java.util.ArrayList;
 import java.util.LinkedList;
-import java.util.Queue;
-
 public class BTleftView {
 
     static class Node {
@@ -11,8 +9,6 @@ public class BTleftView {
 
         Node(int data) {
             this.data = data;
-            left = null;
-            right = null;
         }
     }
 
