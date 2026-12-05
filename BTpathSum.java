@@ -7,8 +7,6 @@ public class BTpathSum {
 
         Node(int data) {
             this.data = data;
-            left = null;
-            right = null;
         }
     }
 
