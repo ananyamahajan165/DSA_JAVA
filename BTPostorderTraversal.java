@@ -71,10 +71,10 @@ public class BTPostorderTraversal {
 
         System.out.println("Postorder Recursive:");
         postorderRecursive(root);
-
         System.out.println();
 
         System.out.println("Postorder Iterative:");
         postorderIterative(root);
+        System.out.println();
     }
 }
