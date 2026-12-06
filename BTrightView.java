@@ -93,5 +93,6 @@ public class BTrightView {
 
         System.out.println("Right View using Recursion:");
         System.out.println(ans);
+        System.out.println();
     }
 }
