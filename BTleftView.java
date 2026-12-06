@@ -1,6 +1,8 @@
 
 import java.util.ArrayList;
 import java.util.LinkedList;
+import java.util.Queue;
+
 public class BTleftView {
 
     static class Node {
@@ -20,7 +22,7 @@ public class BTleftView {
             return ans;
         }
 
-        java.util.Queue<Node> q = new LinkedList<>();
+        Queue<Node> q = new LinkedList<>();
         q.add(root);
 
         while (!q.isEmpty()) {
