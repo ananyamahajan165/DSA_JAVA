@@ -68,10 +68,10 @@ public class BTPreorderTraversal {
 
         System.out.println("Preorder Recursive:");
         preorderRecursive(root);
-
         System.out.println();
 
         System.out.println("Preorder Iterative:");
         preorderIterative(root);
+        System.out.println();
     }
 }
