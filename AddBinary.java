@@ -34,6 +34,6 @@ public class AddBinary {
         String a = "11";
         String b = "1";
 
-        System.out.println(addBinary(a, b)); // Output: 100
+        System.out.println(a + " + " + b + " = " + addBinary(a, b));
     }
 }
