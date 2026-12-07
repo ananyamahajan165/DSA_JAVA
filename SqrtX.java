@@ -1,6 +1,8 @@
 public class SqrtX {
     public int mySqrt(int x) {
-        if (x == 0) return 0;
+        if (x == 0) {
+            return 0;
+        }
         int s = 1;
         int e = x;
         int ans = 0;
