@@ -11,6 +11,10 @@ public class FindNthRoot {
             int mid = low + (high - low) / 2;
             long power = 1;
             for (int i = 1; i <= n; i++) {
+                if (power > m / mid) {
+                    power = m + 1L;
+                    break;
+                }
                 power *= mid;
             }
 
