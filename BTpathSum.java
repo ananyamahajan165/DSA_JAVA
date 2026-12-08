@@ -25,8 +25,8 @@ public class BTpathSum {
             return remainingSum == 0;
         }
 
-        return hasPathSum(root.left, remainingSum) ||
-               hasPathSum(root.right, remainingSum);
+        return hasPathSum(root.left, remainingSum)
+                || hasPathSum(root.right, remainingSum);
     }
 
     public static void main(String[] args) {
