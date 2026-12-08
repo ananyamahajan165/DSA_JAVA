@@ -18,6 +18,7 @@ I use this repository to:
 - Binary Search
 - Two Pointers
 - Prefix Sum
+- Graphs
 - Math
 - Prime Numbers
 - Trees
