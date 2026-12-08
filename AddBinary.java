@@ -2,6 +2,10 @@ public class AddBinary {
 
     public static String addBinary(String a, String b) {
 
+        if (a == null || b == null) {
+            throw new IllegalArgumentException("Binary strings cannot be null");
+        }
+
         int i = a.length() - 1;
         int j = b.length() - 1;
         int carry = 0;
