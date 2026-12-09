@@ -3,7 +3,7 @@ public class TwoSumIIInputArrayIsSorted {
         int l=0;
         int r=nums.length-1;
         while(l<r){
-            int sum=nums[l]+nums[r];
+            long sum=(long) nums[l]+nums[r];
             if(sum==target){
                 return new int[]{l+1,r+1};
             }
