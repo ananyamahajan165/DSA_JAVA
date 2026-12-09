@@ -1,16 +1,16 @@
 
 public class BTpathSum {
 
-    static class Node {
-        int data;
-        Node left, right;
+    public static class Node {
+        public int data;
+        public Node left, right;
 
-        Node(int data) {
+        public Node(int data) {
             this.data = data;
         }
     }
 
-    static boolean hasPathSum(Node root, int targetSum) {
+    public static boolean hasPathSum(Node root, int targetSum) {
         return hasPathSum(root, (long) targetSum);
     }
 
