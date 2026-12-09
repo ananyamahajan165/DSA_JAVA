@@ -1,19 +1,26 @@
 public class ValidPalindrome {
     public boolean isPalindrome(String s) {
-        int l = 0;
-        int r = s.length() - 1;
-        while (l < r) {
-            while (l < r && !Character.isLetterOrDigit(s.charAt(l))) {
-                l++;
+        int left = 0;
+        int right = s.length();
+        while (left < right) {
+            int leftCodePoint = s.codePointAt(left);
+            if (!Character.isLetterOrDigit(leftCodePoint)) {
+                left += Character.charCount(leftCodePoint);
+                continue;
             }
-            while (l < r && !Character.isLetterOrDigit(s.charAt(r))) {
-                r--;
+
+            int rightCodePoint = s.codePointBefore(right);
+            if (!Character.isLetterOrDigit(rightCodePoint)) {
+                right -= Character.charCount(rightCodePoint);
+                continue;
             }
-            if (Character.toLowerCase(s.charAt(l)) != Character.toLowerCase(s.charAt(r))) {
+
+            if (Character.toLowerCase(leftCodePoint) != Character.toLowerCase(rightCodePoint)) {
                 return false;
             }
-            l++;
-            r--;
+
+            left += Character.charCount(leftCodePoint);
+            right -= Character.charCount(rightCodePoint);
         }
         return true;
     }
