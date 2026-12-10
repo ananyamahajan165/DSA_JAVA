@@ -13,7 +13,9 @@ public class CountChars {
                 if(ch=='a' || ch=='e' || ch=='i' || ch=='o' || ch=='u'){
                     vowels++;
                 }
-                conso++;
+                else{
+                    conso++;
+                }
             }
             else if(Character.isDigit(ch)){
                 digits++;
