@@ -11,13 +11,14 @@ public class Armstrong {
         return sum==original;
     }
     public static void main(String[] args) {
-        Scanner scn = new Scanner(System.in);
-        int a = scn.nextInt();
-        if(armstrong(a)){
-            System.out.println("Yes its a armstrong number");
-        }
-        else{
-            System.out.println("No");
+        try (Scanner scn = new Scanner(System.in)) {
+            int a = scn.nextInt();
+            if(armstrong(a)){
+                System.out.println("Yes its a armstrong number");
+            }
+            else{
+                System.out.println("No");
+            }
         }
     }
 }
