@@ -49,5 +49,6 @@ public class BTpathSum {
         int targetSum = 22;
 
         System.out.println("Has path sum " + targetSum + ": " + hasPathSum(root, targetSum));
+        System.out.println("Has path sum 23: " + hasPathSum(root, 23));
     }
 }
