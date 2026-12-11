@@ -2,9 +2,9 @@ public class MaximumAverageSubarrayI {
     public double findMaxAverage(int[] nums, int k) {
         int i=0;
         int j=0;
-        int sum=0;
+        long sum=0;
         int n=nums.length;
-        int max = Integer.MIN_VALUE;
+        long max = Long.MIN_VALUE;
         while(j<n){
             sum+=nums[j];
             if(j-i+1<k) j++;
@@ -14,6 +14,6 @@ public class MaximumAverageSubarrayI {
                 i++;j++;
             }
         }
-        return (double) (max)/k;
+        return (double) max/k;
     }
 }
