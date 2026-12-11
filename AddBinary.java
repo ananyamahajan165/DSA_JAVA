@@ -5,6 +5,9 @@ public class AddBinary {
         if (a == null || b == null) {
             throw new IllegalArgumentException("Binary strings cannot be null");
         }
+        if (!a.matches("[01]+") || !b.matches("[01]+")) {
+            throw new IllegalArgumentException("Binary strings must contain only 0 and 1");
+        }
 
         int i = a.length() - 1;
         int j = b.length() - 1;
