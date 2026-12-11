@@ -1,25 +1,21 @@
-import java.util.HashSet;
+import java.util.HashMap;
 
 public class LongestSubstringWithoutRepeatingCharacters {
 
     public static int lengthOfLongestSubstring(String s) {
-        int i = 0;
-        int j = 0;
+        int left = 0;
         int ans = 0;
+        int index = 0;
+        HashMap<Integer, Integer> lastSeen = new HashMap<>();
 
-        HashSet<Character> set = new HashSet<>();
-
-        while (j < s.length()) {
-            char ch = s.charAt(j);
-
-            if (!set.contains(ch)) {
-                ans = Math.max(ans, j - i + 1);
-                set.add(ch);
-                j++;
-            } else {
-                set.remove(s.charAt(i));
-                i++;
+        for (int offset = 0; offset < s.length(); index++) {
+            int codePoint = s.codePointAt(offset);
+            Integer previous = lastSeen.put(codePoint, index);
+            if (previous != null && previous >= left) {
+                left = previous + 1;
             }
+            ans = Math.max(ans, index - left + 1);
+            offset += Character.charCount(codePoint);
         }
 
         return ans;
