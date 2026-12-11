@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class CountPrime {
     static boolean isPrime(int n){
         if(n<=1) return false;
-        for(int i=2;i*i<=n;i++){
+        for(int i=2;i<=n/i;i++){
             if(n%i==0){
                 return false;
             }
@@ -11,8 +11,8 @@ public class CountPrime {
         return true;
     }
     static int range(int a,int b){
-        for(int i=a;i<=b;i++){
-            if(isPrime(i)){
+        for(long i=a;i<=b;i++){
+            if(isPrime((int)i)){
                 System.out.print(i+" ");
             }
         }
