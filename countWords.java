@@ -4,14 +4,16 @@ import java.util.Scanner;
 
 public class countWords {
     static int countwords(String filename) throws Exception{
-        BufferedReader br = new BufferedReader(new FileReader(filename));
         int count=0;
-        String line;
-        while((line=br.readLine())!=null){
-            String words[] = line.split(" ");
-            count+=words.length;
+        try (BufferedReader br = new BufferedReader(new FileReader(filename))) {
+            String line;
+            while((line=br.readLine())!=null){
+                String trimmedLine = line.trim();
+                if (!trimmedLine.isEmpty()) {
+                    count += trimmedLine.split("\\s+").length;
+                }
+            }
         }
-        br.close();
         return count;
     }
     public static void main(String[] args) throws Exception{
