@@ -11,12 +11,13 @@ public class CustomException {
         System.out.println("Valid Marks");
     }
     public static void main(String args[]) {
-        Scanner sc = new Scanner(System.in);
-        int marks = sc.nextInt();
-        try {
-            checkMarks(marks);
-        } catch (InvalidMarksException e) {
-            System.out.println(e.getMessage());
+        try (Scanner sc = new Scanner(System.in)) {
+            int marks = sc.nextInt();
+            try {
+                checkMarks(marks);
+            } catch (InvalidMarksException e) {
+                System.out.println(e.getMessage());
+            }
         }
     }
 }
