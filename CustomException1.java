@@ -6,6 +6,8 @@ class InsufficientBalanceException extends Exception {
 }
 public class CustomException1 {
     static void withdraw(double balance, double amount) throws InsufficientBalanceException {
+        if (amount < 0)
+            throw new InsufficientBalanceException("Withdrawal amount cannot be negative");
         if (amount > balance)
             throw new InsufficientBalanceException("Insufficient Balance");
         else {
