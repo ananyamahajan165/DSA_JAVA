@@ -9,8 +9,13 @@ public class ValidAnagram {
         int[] freq = new int[26];
 
         for (int i = 0; i < s.length(); i++) {
-            freq[Character.toLowerCase(s.charAt(i)) - 'a']++;
-            freq[Character.toLowerCase(t.charAt(i)) - 'a']--;
+            char sChar = Character.toLowerCase(s.charAt(i));
+            char tChar = Character.toLowerCase(t.charAt(i));
+            if (sChar < 'a' || sChar > 'z' || tChar < 'a' || tChar > 'z') {
+                return false;
+            }
+            freq[sChar - 'a']++;
+            freq[tChar - 'a']--;
         }
 
         for (int i = 0; i < 26; i++) {
