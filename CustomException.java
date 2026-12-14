@@ -7,7 +7,7 @@ class InvalidMarksException extends Exception {
 public class CustomException {
     static void checkMarks(int marks) throws InvalidMarksException {
         if (marks < 0 || marks > 100)
-            throw new InvalidMarksException("Invalid Marks");
+            throw new InvalidMarksException("Marks must be between 0 and 100");
         System.out.println("Valid Marks");
     }
     public static void main(String args[]) {
