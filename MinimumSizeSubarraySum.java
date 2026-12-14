@@ -4,7 +4,7 @@ public class MinimumSizeSubarraySum {
 
         int i = 0;
         int j = 0;
-        int sum = 0;
+        long sum = 0;
         int ans = Integer.MAX_VALUE;
 
         while (j < nums.length) {
