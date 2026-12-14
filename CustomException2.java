@@ -18,13 +18,13 @@ public class CustomException2 {
         }
     }
      public static void main(String args[]) {
-        Scanner sc = new Scanner(System.in);
-        int age = sc.nextInt();
-        try {
-            ageexception(age);
-        } catch (InvalidAgeException e) {
-            System.out.println(e.getMessage());
+       try (Scanner sc = new Scanner(System.in)) {
+           int age = sc.nextInt();
+           try {
+               ageexception(age);
+           } catch (InvalidAgeException e) {
+               System.out.println(e.getMessage());
+           }
         }
-        sc.close();
     }
 }
