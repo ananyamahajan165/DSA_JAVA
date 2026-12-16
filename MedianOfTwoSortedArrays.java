@@ -3,6 +3,10 @@ public class MedianOfTwoSortedArrays {
 
         int m = nums1.length;
         int n = nums2.length;
+        if (m + n == 0) {
+            throw new IllegalArgumentException("At least one array must be non-empty");
+        }
+
         int[] arr = new int[m + n];
 
         int i = 0, j = 0, k = 0;
