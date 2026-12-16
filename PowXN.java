@@ -10,6 +10,9 @@ public class PowXN {
 
         if (N < 0) {
             x = 1 / x;
+            if (N == Long.MIN_VALUE) {
+                return myPow(x, Long.MAX_VALUE) * x;
+            }
             N = -N;
         }
 
