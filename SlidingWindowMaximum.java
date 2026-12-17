@@ -3,6 +3,10 @@ import java.util.LinkedList;
 
 public class SlidingWindowMaximum {
     public int[] maxSlidingWindow(int[] nums, int k) {
+        if (nums == null || k < 1 || k > nums.length) {
+            throw new IllegalArgumentException("k must be between 1 and nums.length");
+        }
+
         int i=0;
         int j=0;
         int index=0;
