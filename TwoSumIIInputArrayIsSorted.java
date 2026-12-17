@@ -3,6 +3,9 @@ public class TwoSumIIInputArrayIsSorted {
         if (nums == null) {
             throw new IllegalArgumentException("nums must not be null");
         }
+        if (nums.length < 2) {
+            return new int[]{-1, -1};
+        }
 
         int l=0;
         int r=nums.length-1;
