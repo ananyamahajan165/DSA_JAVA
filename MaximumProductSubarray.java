@@ -1,5 +1,9 @@
 public class MaximumProductSubarray {
     public int maxProduct(int[] nums) {
+        if (nums == null || nums.length == 0) {
+            throw new IllegalArgumentException("nums must not be null or empty");
+        }
+
         int pref=1;
         int suff=1;
         int ans = Integer.MIN_VALUE;
