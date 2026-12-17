@@ -1,5 +1,9 @@
 public class FindMinimumInRotatedSortedArray {
     public int findMin(int[] nums) {
+        if (nums == null || nums.length == 0) {
+            throw new IllegalArgumentException("nums must not be null or empty");
+        }
+
         int s = 0;
         int e = nums.length - 1;
         if (nums[s] <= nums[e]) {
