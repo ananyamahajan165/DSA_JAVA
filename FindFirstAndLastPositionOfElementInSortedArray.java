@@ -42,6 +42,10 @@ public class FindFirstAndLastPositionOfElementInSortedArray {
         return ans;
     }
     public int[] searchRange(int[] nums, int t) {
+        if (nums == null) {
+            throw new IllegalArgumentException("nums must not be null");
+        }
+
         int n = nums.length;
         int ans[] = new int[2];
         ans[0] = lowerBound(nums, t, n);
