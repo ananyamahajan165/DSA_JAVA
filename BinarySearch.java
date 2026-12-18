@@ -1,5 +1,9 @@
 public class BinarySearch {
     public int search(int[] nums, int target) {
+        if (nums == null) {
+            throw new IllegalArgumentException("nums must not be null");
+        }
+
         int l = 0;
         int r = nums.length - 1;
         while (l <= r) {
