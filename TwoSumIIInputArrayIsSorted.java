@@ -7,18 +7,16 @@ public class TwoSumIIInputArrayIsSorted {
             return new int[]{-1, -1};
         }
 
-        int l=0;
-        int r=nums.length-1;
-        while(l<r){
-            long sum=(long) nums[l]+nums[r];
-            if(sum==target){
-                return new int[]{l+1,r+1};
-            }
-            else if(sum<target){
-                l++;
-            }
-            else{
-            r--;
+        int left = 0;
+        int right = nums.length - 1;
+        while (left < right) {
+            long sum = (long) nums[left] + nums[right];
+            if (sum == target) {
+                return new int[]{left + 1, right + 1};
+            } else if (sum < target) {
+                left++;
+            } else {
+                right--;
             }
         }
         return new int[]{-1,-1};
