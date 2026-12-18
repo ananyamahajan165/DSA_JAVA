@@ -1,6 +1,14 @@
 public class LongestRepeatingCharacterReplacement {
 
     public static int characterReplacement(String s, int k) {
+        if (s == null || k < 0) {
+            throw new IllegalArgumentException("s must not be null and k must not be negative");
+        }
+        for (int i = 0; i < s.length(); i++) {
+            if (s.charAt(i) < 'A' || s.charAt(i) > 'Z') {
+                throw new IllegalArgumentException("s must contain only uppercase English letters");
+            }
+        }
 
         int[] freq = new int[26];
         int i = 0, j = 0, ans = 0, maxFreq = 0;
