@@ -17,6 +17,10 @@ public class PrimeArrangements {
             }
         }
     public int numPrimeArrangements(int n) {
+        if (n < 0 || n >= N) {
+            throw new IllegalArgumentException("n must be between 0 and " + (N - 1));
+        }
+
         sieve();
         int countprime=0;
         for(int i=2;i<=n;i++){
