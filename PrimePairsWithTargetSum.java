@@ -7,7 +7,7 @@ public class PrimePairsWithTargetSum {
     public void sieve(){
         Arrays.fill(prime,1);
         prime[0] = 0;
-        prime[1] = 1;
+        prime[1] = 0;
         for(int i=2;i*i<N;i++){
             if(prime[i]==1){
                 for(int j=i*i;j<N;j+=i){
@@ -17,6 +17,16 @@ public class PrimePairsWithTargetSum {
         }
     }
     public List<List<Integer>> findPrimePairs(int n) {
+        if (n < 0) {
+            throw new IllegalArgumentException("n must not be negative");
+        }
+        if (n < 4) {
+            return new ArrayList<>();
+        }
+        if (n >= N) {
+            throw new IllegalArgumentException("n must be less than " + N);
+        }
+
         sieve();
         int l=2;
         int r=n-1;
