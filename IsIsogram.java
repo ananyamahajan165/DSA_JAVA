@@ -1,6 +1,9 @@
 import java.util.HashSet;
 public class IsIsogram {
     static boolean isIsogram(String str) {
+        if (str == null) {
+            throw new IllegalArgumentException("str must not be null");
+        }
 
     HashSet<Character> set = new HashSet<>();
 
