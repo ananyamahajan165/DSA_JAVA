@@ -12,16 +12,20 @@ public class FindTheDifference {
             }
             freq[ch-'a']++;
         }
+        char extra = 0;
         for(int i=0;i<t.length();i++){
             char ch = t.charAt(i);
             if (ch < 'a' || ch > 'z') {
                 throw new IllegalArgumentException("Inputs must contain only lowercase English letters");
             }
             freq[ch-'a']--;
-            if(freq[ch-'a']<0){
-                return ch;
+            if (freq[ch - 'a'] < 0) {
+                if (extra != 0) {
+                    throw new IllegalArgumentException("t must contain all characters from s plus one extra");
+                }
+                extra = ch;
             }
         }
-        return ' ';
+        return extra;
     }
 }
