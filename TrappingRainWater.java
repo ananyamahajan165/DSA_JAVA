@@ -1,5 +1,8 @@
 public class TrappingRainWater {
     public int trap(int[] height) {
+        if (height == null) {
+            throw new IllegalArgumentException("height must not be null");
+        }
 
         int left = 0;
         int right = height.length - 1;
