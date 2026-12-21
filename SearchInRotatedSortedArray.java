@@ -1,5 +1,9 @@
 public class SearchInRotatedSortedArray {
     public int search(int[] nums, int target) {
+        if (nums == null) {
+            throw new IllegalArgumentException("nums must not be null");
+        }
+
         int left = 0,right=nums.length-1;
         while(left<=right){
             int mid = left+(right-left)/2;
