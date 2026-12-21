@@ -1,6 +1,10 @@
 public class FindFirstAndLastPosition {
     
     public int search(int[] arr, int t, int first) {
+        if (arr == null) {
+            throw new IllegalArgumentException("arr must not be null");
+        }
+
         int s = 0;
         int e = arr.length - 1;
         int ans = -1;
