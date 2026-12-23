@@ -3,6 +3,10 @@ import java.util.HashMap;
 public class LongestSubstringWithoutRepeatingCharacters {
 
     public static int lengthOfLongestSubstring(String s) {
+        if (s == null) {
+            throw new IllegalArgumentException("s must not be null");
+        }
+
         int left = 0;
         int ans = 0;
         int index = 0;
