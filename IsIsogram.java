@@ -1,27 +1,21 @@
 import java.util.HashSet;
+import java.util.Set;
 public class IsIsogram {
     static boolean isIsogram(String str) {
         if (str == null) {
             throw new IllegalArgumentException("str must not be null");
         }
 
-    HashSet<Character> set = new HashSet<>();
+        Set<Integer> seen = new HashSet<>();
 
-    str = str.toLowerCase();
-
-    for (int i = 0; i < str.length(); i++) {
-
-        char ch = str.charAt(i);
-
-        if (Character.isLetter(ch)) {
-
-            if (set.contains(ch))
+        for (int offset = 0; offset < str.length();) {
+            int codePoint = Character.toLowerCase(str.codePointAt(offset));
+            if (Character.isLetter(codePoint) && !seen.add(codePoint)) {
                 return false;
-
-            set.add(ch);
+            }
+            offset += Character.charCount(codePoint);
         }
-    }
 
-    return true;
+        return true;
 }
 }
