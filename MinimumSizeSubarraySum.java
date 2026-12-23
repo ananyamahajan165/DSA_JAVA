@@ -1,6 +1,9 @@
 public class MinimumSizeSubarraySum {
 
     public static int minSubArrayLen(int target, int[] nums) {
+        if (nums == null) {
+            throw new IllegalArgumentException("nums must not be null");
+        }
 
         int i = 0;
         int j = 0;
