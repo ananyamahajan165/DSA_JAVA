@@ -11,12 +11,14 @@ public class CountPrime {
         return true;
     }
     static int range(int a,int b){
+        int count = 0;
         for(long i=a;i<=b;i++){
             if(isPrime((int)i)){
                 System.out.print(i+" ");
+                count++;
             }
         }
-        return -1;
+        return count;
     }
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
