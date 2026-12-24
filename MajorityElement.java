@@ -1,6 +1,9 @@
 import java.util.*;
 class Solution {
     public int majorityElement(int[] nums) {
+        if (nums == null || nums.length == 0) {
+            return -1;
+        }
         
         HashMap<Integer,Integer> map = new HashMap<>();
         for(int num : nums){
