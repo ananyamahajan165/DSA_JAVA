@@ -1,4 +1,5 @@
 import java.util.HashSet;
+import java.util.Set;
 
 public class ContainsDuplicate {
     public boolean containsDuplicate(int[] nums) {
@@ -9,7 +10,7 @@ public class ContainsDuplicate {
             return false;
         }
 
-        HashSet<Integer> set = new HashSet<>();
+        Set<Integer> set = new HashSet<>();
         for (int num : nums) {
             if (!set.add(num)) {
                 return true;
