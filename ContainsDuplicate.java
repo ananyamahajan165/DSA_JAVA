@@ -10,7 +10,7 @@ public class ContainsDuplicate {
             return false;
         }
 
-        Set<Integer> set = new HashSet<>();
+        Set<Integer> set = new HashSet<>(nums.length);
         for (int num : nums) {
             if (!set.add(num)) {
                 return true;
