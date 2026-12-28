@@ -18,4 +18,9 @@ public class ContainsDuplicate {
         }
         return false;
     }
+
+    public static void main(String[] args) {
+        ContainsDuplicate solution = new ContainsDuplicate();
+        System.out.println(solution.containsDuplicate(new int[]{1, 2, 3, 1}));
+    }
 }
