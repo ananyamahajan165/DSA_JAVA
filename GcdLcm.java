@@ -8,7 +8,8 @@ public class GcdLcm {
     }
     static int lcm(int a, int b) {
         if(a == 0 || b == 0) return 0;
-        return Math.abs((a / gcd(a, b)) * b);
+        int reducedA = a / gcd(a, b);
+        return Math.abs(reducedA * b);
     }
     public static void main(String args[]) {
         Scanner sc = new Scanner(System.in);
