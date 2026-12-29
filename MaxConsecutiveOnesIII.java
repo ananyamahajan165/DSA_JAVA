@@ -1,6 +1,9 @@
 public class MaxConsecutiveOnesIII {
 
     public static int longestOnes(int[] nums, int k) {
+        if (nums == null || k < 0) {
+            throw new IllegalArgumentException("nums must not be null and k must not be negative");
+        }
         int i = 0;
         int j = 0;
         int ans = 0;
