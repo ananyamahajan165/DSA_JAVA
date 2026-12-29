@@ -1,6 +1,9 @@
 public class FindFirstAndLastPositionOfElementInSortedArray {
 
     public int lowerBound(int arr[], int t, int n){
+        if (arr == null || n < 0 || n > arr.length) {
+            throw new IllegalArgumentException("n must be between 0 and arr.length");
+        }
         int s = 0;
         int e = n-1;
         int m = 0;
@@ -22,6 +25,9 @@ public class FindFirstAndLastPositionOfElementInSortedArray {
     }
     
     public int upperBound(int arr[], int t, int n){
+        if (arr == null || n < 0 || n > arr.length) {
+            throw new IllegalArgumentException("n must be between 0 and arr.length");
+        }
         int s = 0;
         int e = n-1;
         int m = 0;
