@@ -1,5 +1,8 @@
 public class ValidPalindrome {
     public boolean isPalindrome(String s) {
+        if (s == null) {
+            return false;
+        }
         int left = 0;
         int right = s.length();
         while (left < right) {
