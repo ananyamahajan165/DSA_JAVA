@@ -1,5 +1,8 @@
 public class MedianOfTwoSortedArrays {
     public double findMedianSortedArrays(int[] nums1, int[] nums2) {
+        if (nums1 == null || nums2 == null) {
+            throw new IllegalArgumentException("Input arrays must not be null");
+        }
 
         int m = nums1.length;
         int n = nums2.length;
