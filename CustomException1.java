@@ -18,15 +18,15 @@ public class CustomException1 {
         System.out.println("Remaining Balance = " + balance);
     }
     public static void main(String args[]) {
-        Scanner sc = new Scanner(System.in);
-        double balance = sc.nextDouble();
-        double amount = sc.nextDouble();
-        try {
-            withdraw(balance, amount);
-        } catch (InsufficientBalanceException e) {
-            System.out.println(e.getMessage());
+        try (Scanner sc = new Scanner(System.in)) {
+            double balance = sc.nextDouble();
+            double amount = sc.nextDouble();
+            try {
+                withdraw(balance, amount);
+            } catch (InsufficientBalanceException e) {
+                System.out.println(e.getMessage());
+            }
         }
-        sc.close();
     }
 }
 
