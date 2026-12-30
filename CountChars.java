@@ -2,6 +2,10 @@ import java.util.Scanner;
 
 public class CountChars {
     static void countChars(String str){
+        if (str == null) {
+            throw new IllegalArgumentException("str must not be null");
+        }
+
         int vowels=0;
         int conso=0;
         int digits=0;
@@ -30,12 +34,9 @@ public class CountChars {
         System.out.println("Special = " + special);
     }
     public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        String str = sc.nextLine();
-
-        countChars(str);
-        sc.close();
+        try (Scanner sc = new Scanner(System.in)) {
+            String str = sc.nextLine();
+            countChars(str);
+        }
     }
 }
