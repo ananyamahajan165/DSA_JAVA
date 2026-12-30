@@ -16,6 +16,10 @@ public class ClosestPrimeNumbersInRange {
         }
     }
     public int[] closestPrimes(int left, int right) {
+        if (left < 0 || right < left || right >= N) {
+            throw new IllegalArgumentException("Range must be within 0 and " + (N - 1));
+        }
+
         sieve();
         int ans[] = {-1,-1};
         int mindiff = Integer.MAX_VALUE;
