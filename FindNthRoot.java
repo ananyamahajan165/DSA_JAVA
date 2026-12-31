@@ -6,6 +6,8 @@ public class FindNthRoot {
 
         if (m == 0)
             return 0;
+        if (m < 0)
+            return -1;
 
         int low = 1;
         int high = m;
