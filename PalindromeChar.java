@@ -2,6 +2,9 @@ import java.util.Scanner;
 
 public class PalindromeChar {
     static boolean palindromechar(String str){
+        if (str == null) {
+            throw new IllegalArgumentException("str must not be null");
+        }
         str = str.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
         int i=0,j=str.length()-1;
         while(i<j){
