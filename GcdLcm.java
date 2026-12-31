@@ -12,11 +12,12 @@ public class GcdLcm {
         return Math.abs(reducedA * b);
     }
     public static void main(String args[]) {
-        Scanner sc = new Scanner(System.in);
-        int a = sc.nextInt();
-        int b = sc.nextInt();
-        System.out.println("GCD = " + gcd(a, b));
-        System.out.println("LCM = " + lcm(a, b));
+        try (Scanner sc = new Scanner(System.in)) {
+            int a = sc.nextInt();
+            int b = sc.nextInt();
+            System.out.println("GCD = " + gcd(a, b));
+            System.out.println("LCM = " + lcm(a, b));
+        }
     }
 }
 
