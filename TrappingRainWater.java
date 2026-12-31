@@ -3,6 +3,11 @@ public class TrappingRainWater {
         if (height == null) {
             throw new IllegalArgumentException("height must not be null");
         }
+        for (int value : height) {
+            if (value < 0) {
+                throw new IllegalArgumentException("height values must not be negative");
+            }
+        }
 
         int left = 0;
         int right = height.length - 1;
