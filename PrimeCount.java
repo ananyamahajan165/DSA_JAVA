@@ -1,5 +1,6 @@
 
-import java.util.*;
+import java.util.Arrays;
+import java.util.Scanner;
 
 public class PrimeCount {
     public int PrimeCount(int n) {
