@@ -1,4 +1,5 @@
-import java.util.*;
+import java.util.Scanner;
+
 public class Armstrong {
     static boolean armstrong(int n){
         int original = n;
